@@ -1,0 +1,6 @@
+/assets/sb/:file /sb-:file 200
+/assets/wappen/:file /wappen-:file 200
+/assets/trainer/:file /trainer-:file 200
+/assets/wettbewerbe/:file /wettbewerbe-:file 200
+/assets/flaggen/:file /flaggen-:file 200
+/assets/megens/:file /megens-:file 200
